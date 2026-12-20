@@ -12,3 +12,6 @@ here using many commands
 7.git commit -m "text message for your reference".
 8.git push --our local machine source move to main / master.
 9.git pull --copy the source code from main.
+
+
+---Commands 
