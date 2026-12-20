@@ -3,5 +3,12 @@ Github is cloude based platform owner by microsoft it's storing, maintaining and
 here using many commands
 
 1.git branch --display available branches.
-2.git branch branch name --create new branch
-3.git check
+        * symbol available which branch located.
+2.git branch branch name --create new branch.
+3.git checkout --change one branch to another branch.
+4.git add . --Save all files.
+5.git add "filename" --Save respective file.
+6.git status --check file status.
+7.git commit -m "text message for your reference".
+8.git push --our local machine source move to main / master.
+9.git pull --copy the source code from main.
