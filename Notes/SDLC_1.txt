@@ -1,0 +1,22 @@
+Crated Date : 19-12-2026
+SDLC => Software Development Life Cycle.
+SDLC is having 6 phases
+1.Requirement Analysis         2.System Design
+3.Development / Implementation 4.QA
+5.Go Live                      6.Maintanance
+
+1.Requirement Analysis : During Requirement analysis business analysis , product 4
+owner and project manager read the user entire requirements once. if there is any 
+doubts clarify with bussiness analysis team and clear then move to system design.
+
+2.System design : During system design to analysis user requirement then decide h which platformat we use front and back end. how much it will take, how many resource  and project cost etc...it all the planed.
+
+3.Developement / Implement : During developemt team create a application once user requirement is completed then tested itself. Then move to QA team.
+
+4.QA (Quality assurance) : During QA is start testing fing the application bugs if not user requirement is satisfy then reported to developement team. once developer fixed the bug all requirement is working fine Then goto live
+
+5.Go Live : Testing is completed then goto live environment deployed production actual user.
+
+8.Maintanance : Maintanance means nothing once our application is go to live developer doing support, maintanance & Monitore our application.
+
+It is SDLC completed.
