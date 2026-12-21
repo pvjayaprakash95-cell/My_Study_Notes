@@ -1,1 +1,4 @@
 github is cloude based platform built a git where developer storing,merging and collaborate code. 
+
+
+git branch --list the available branches.
