@@ -1,0 +1,1 @@
+github is cloude based platform built on git where developer storing,merging and collaborate with code.
