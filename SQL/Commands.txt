@@ -1,22 +1,34 @@
 What is sql ?
-  Sql is a Structured query language.
+  Sql is a Structured query language used to communicate with relation database.
+  we use SQL to
+  Create database
+  Insert a new records.
+  Update a exisiting records
+  Delete a records
+  Retrive the records
+  Manage database access.
+
 It's having 5 Command
 
 DDL => Data Defanition Language.
-    here will explain why we use DDL commad. DDL having 4 commands 
+    here will explain why we use DDL used create,modify,delete such as table or view,procedure,fucntions or other databse objection
         CREATE => Create a new table or function or procedure.
-        ALTER  => change table or function or procedure name or change column name.
-        TRUNCATE => remove the table records.
-        DROP => drop the databse table.
+        ALTER  => Modify such as exisiting databse objectds adding or renaming column.
+        TRUNCATE => remove all records keep structure.
+        DROP => delete databse object include structure.
 DML => Data Manipulation Language.
+        DML usage is manipulate the data inside of database table.
         INSERT => key in new records.
         UPDATE => Modify the exisiting records.
         DELETE => Delete the table records.
 DCL => Data Control Language.
+        DCL useage is control database permission access and denided.
         GRAND  => Given database access.
         REVOKE => Disconnect the Database access.
 TCL => Transaction Control language.
+        TCL usage is manage the databse transactions.
         ROLLBACK => Undo the transaction before commit.
         COMMIT => Save as table of transactions.
 DQL => Data Query Language.
+        DQL usage is retrive the records from databse tables.
         SELECT => Select query.
